@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this analysis, cite the project and the original competition dataset."
+title: "Fast, Stable, and Still Not Enough"
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Xuxu"
+    alias: "zhangxxu"
+date-released: "2026-11-24"
+abstract: "An evaluation of the incremental information in 10 Hz NFL combine pass-rush tracking beyond body size, NGS athleticism, role, and draft year."
+keywords:
+  - NFL
+  - sports analytics
+  - player tracking
+  - pass rush
+  - Kaggle
+license: MIT
+references:
+  - type: dataset
+    title: "NFL Big Data Bowl 2027"
+    authors:
+      - family-names: "Lopez"
+        given-names: "Michael"
+      - family-names: "Blake"
+        given-names: "Ally"
+      - family-names: "Bliss"
+        given-names: "Tom"
+      - family-names: "Howard"
+        given-names: "Addison"
+      - family-names: "Mooney"
+        given-names: "Paul"
+    year: 2026
+    url: "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027"
