@@ -1,0 +1,40 @@
+# Competition data must never be redistributed through this repository.
+/data/*
+!/data/README.md
+
+combine_tracking.csv
+game_tracking_*.csv
+player_play.csv
+players.csv
+combine_results.csv
+games.csv
+player_career_successes.csv
+
+# Row-level or reconstructed datasets
+analysis_frame.csv
+player_motion_features.csv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+
+# Credentials and local configuration
+kaggle.json
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
