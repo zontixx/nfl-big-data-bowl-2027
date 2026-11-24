@@ -1,0 +1,4 @@
+model,n_boot_valid,odds_ratio,or_ci_lower,or_ci_upper,p_value
+Max speed | size + NGS,1000,0.9946,0.8869,1.2702,0.9760
+Max speed | 40-yard subsample,1000,0.9570,0.8407,1.2646,0.6260
+Slower-side speed | size + NGS,1000,0.9485,0.8570,1.1932,0.4780

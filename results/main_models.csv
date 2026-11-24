@@ -1,0 +1,4 @@
+model,n,odds_ratio,or_ci_lower,or_ci_upper,p_value,phi,aic_base,aic_full,delta_aic,lr_pvalue
+Max speed | size + NGS,61,0.9889,0.8837,1.1067,0.8460,2.0045,377.6278,379.5524,1.9246,0.7836
+Max speed | 40-yard subsample,45,0.9479,0.8287,1.0843,0.2750,1.9797,276.0254,276.8335,0.8081,0.2750
+Slower-side speed | size + NGS,56,0.9431,0.8526,1.0432,0.2548,1.9024,341.2042,340.7794,-0.4249,0.1194
